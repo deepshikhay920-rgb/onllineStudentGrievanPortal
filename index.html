@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Student Grievance Portal</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <div class="container">
+        <h1>Online Student Grievance Portal</h1>
+
+        <div class="form-section">
+            <h2>Submit Your Grievance</h2>
+            <form id="grievanceForm">
+
+                <input type="text" id="name" placeholder="Your Name" required>
+
+                <input type="text" id="roll" placeholder="Roll Number" required>
+
+                <select id="category" required>
+                    <option value="">Select Category</option>
+                    <option>Hostel Issue</option>
+                    <option>Exam Issue</option>
+                    <option>Fees Issue</option>
+                    <option>Ragging Complaint</option>
+                    <option>Transport Issue</option>
+                </select>
+
+                <textarea id="message" placeholder="Describe your issue" required></textarea>
+
+                <button type="submit">Submit Grievance</button>
+            </form>
+        </div>
+
+        <div class="list-section">
+            <h2>All Submitted Grievances</h2>
+            <table>
+                <thead>
+                    <tr>
+                        <th>Ticket ID</th>
+                        <th>Name</th>
+                        <th>Category</th>
+                        <th>Message</th>
+                        <th>Status</th>
+                    </tr>
+                </thead>
+                <tbody id="grievanceList"></tbody>
+            </table>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
